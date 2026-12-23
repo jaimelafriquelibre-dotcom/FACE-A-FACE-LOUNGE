@@ -1,0 +1,12 @@
+/* Finition visuelle globale : surfaces arrondies, contenu centré et photos locales. */
+body{text-align:center}
+.site-header nav{justify-content:center}
+.button,.button-outline,.nav-cta,.menu-toggle{border-radius:999px}
+.menu-grid article,.contact-grid a,.social-link-grid a,.media-card{border-radius:18px}
+.page-hero{background-image:linear-gradient(180deg,rgba(5,6,9,.72),rgba(5,6,9,.9)),url('assets/social-all-03.jpg');background-position:center;background-size:cover}
+.content-section{background-image:linear-gradient(180deg,rgba(244,245,248,.94),rgba(244,245,248,.97)),url('assets/social-all-07.jpg');background-position:center;background-size:cover}
+.social-section,.media-explorer{background-image:linear-gradient(180deg,rgba(11,11,19,.92),rgba(11,11,19,.96)),url('assets/social-all-12.jpg');background-position:center;background-size:cover}
+.image-break{background-position:center;background-size:cover}
+.hero-stamp{border-radius:50%}
+.page-hero h1,.page-hero .intro,.content-section h2,.content-section>p,.hero-copy h1,.hero-copy .intro{margin-left:auto;margin-right:auto}
+@media(max-width:760px){.site-header nav{align-items:center}.page-hero{background-position:center}.button,.button-outline{min-width:210px}.menu-grid article,.contact-grid a,.social-link-grid a,.media-card{border-radius:14px}}

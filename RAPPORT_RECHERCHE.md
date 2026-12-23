@@ -23,6 +23,10 @@ Date de consultation : **23 décembre 2026**.
 
 ## Limites et contradictions
 
+### Confirmation officielle la plus récente
+
+La bio Instagram officielle consultée le 23/12/2026 affiche : « Bar · Lounge · Terrasse · Chicha », « Angré Château en face de Sococé », « Réservation : +225 07 88 37 25 59 » et « 19h - 03h ». Le site utilise désormais cette version comme référence principale. Le numéro `07 69 30 30 52` provenant de fiches tierces n’est plus affiché comme contact de réservation.
+
 - Les horaires et numéros diffèrent selon les sources ; aucun numéro ne doit être considéré comme exclusif sans confirmation du propriétaire.
 - La page Facebook n’a pas pu être analysée dans cet environnement.
 - Les Reels ont été consultés sous forme d’aperçus/miniatures et de légendes ; leur contenu vidéo complet n’a pas été réhébergé.

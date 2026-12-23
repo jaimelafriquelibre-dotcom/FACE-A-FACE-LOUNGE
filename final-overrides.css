@@ -1,0 +1,9 @@
+/* Surcharge finale chargée après les styles principaux. */
+body{background:#050609!important;text-align:center!important}
+.site-header{background:rgba(5,6,9,.96)!important;border-bottom:2px solid #55d8ed!important;box-shadow:0 8px 26px rgba(0,0,0,.45)!important}
+.page-hero{background:linear-gradient(180deg,rgba(5,6,9,.62),rgba(5,6,9,.9)),url('assets/social-all-03.jpg') center/cover!important}
+.content-section{background:linear-gradient(180deg,rgba(5,6,9,.72),rgba(5,6,9,.84)),url('assets/social-all-07.jpg') center/cover!important;color:#f4f5f8!important}
+.content-section p,.content-section h2,.content-section h3,.content-section strong,.content-section small{color:#f4f5f8!important}
+.button,.button-outline{border:1px solid #55d8ed!important;border-radius:999px!important;min-height:52px!important;padding:0 24px!important;background:#55d8ed!important;color:#050609!important;opacity:1!important;text-align:center!important;justify-content:center!important}
+.button-outline{background:#050609!important;color:#55d8ed!important}.button:hover,.button-outline:hover{background:#ed4de3!important;color:#050609!important}
+.site-header nav{display:flex!important;justify-content:center!important;align-items:center!important;gap:24px!important}.site-header nav .nav-cta{display:none!important}
